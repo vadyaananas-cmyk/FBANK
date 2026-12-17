@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="client/assets/branding/app_icon.png" alt="FBANK" width="100%">
+<img src="client/assets/branding/card_logo.png" alt="FBANK" width="100%">
 
 # FBANK
 
