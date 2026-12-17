@@ -1,0 +1,8 @@
+{
+  "BASE_URL": "",
+  "request_timeout_seconds": 15,
+  "app_version": "1.4.0",
+  "dynamic_system_colors": true,
+  "local_demo_enabled": true,
+  "default_language": "ru"
+}

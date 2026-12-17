@@ -1,0 +1,16 @@
+# Пример службы systemd — запускает сервер сам при старте VPS и перезапускает при сбое.
+# Положить в /etc/systemd/system/fbank.service, поправить User и пути, затем:
+#   sudo systemctl daemon-reload && sudo systemctl enable --now fbank
+[Unit]
+Description=FBANK server
+After=network.target
+
+[Service]
+User=fbank
+WorkingDirectory=/opt/fbank/server
+ExecStart=/opt/fbank/server/.venv/bin/python run.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
